@@ -98,7 +98,7 @@ export const STEPS = [
 		id: "resolve",
 		phase: "startup",
 		title: "resolve provider + model",
-		note: "A ?? chain, in priority order. Nothing set one, so the built-in default wins — provider gemini, and getDefaultModel picks the fast model rather than the first in MODELS.",
+		note: "A ?? chain, in priority order. Nothing set one, so the built-in default wins — provider groq, and getDefaultModel picks the fast model rather than the first in MODELS.",
 		file: "src/main.ts:47",
 		nodes: ["main"],
 		payloads: [

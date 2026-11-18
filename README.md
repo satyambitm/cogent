@@ -239,7 +239,7 @@ cogent --print [message]    One-shot: stream the answer to stdout
 echo "..." | cogent -p      Read the prompt from a pipe
 
 Options
-  --provider <name>   anthropic, gemini (default), or groq
+  --provider <name>   anthropic, groq (default), or gemini
   --model <id>        Specific model (see --list-models)
   --session <id>      Resume a saved session (see --list-sessions)
   --list-models       Print available models
