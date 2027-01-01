@@ -6,6 +6,9 @@
 	"bin": {
 		"cogent": "./dist/index.js"
 	},
+	kfjbwekdlkfnlkqw;
+	ljwbeflwkl'f'1f
+	
 	"scripts": {
 		"dev": "tsx --env-file-if-exists=.env src/index.ts",
 		"start": "node --env-file-if-exists=.env dist/index.js",
