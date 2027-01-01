@@ -1,5 +1,5 @@
 # cogent
-
+this branch is of satyam.json
 A minimal coding agent for the terminal. It gives a language model controlled
 access to your filesystem and shell through a small set of tools, then runs an
 autonomous read-act loop until the task is done. Three model providers work out

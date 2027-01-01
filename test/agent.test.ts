@@ -5,6 +5,10 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { runAgent } from "../src/agent/loop.js";
 import { writeTool } from "../src/tools/write.js";
+eojfbwnl
+wfkjwbf
+
+kwefjbew
 
 const geminiKey = process.env.GEMINI_API_KEY;
 const groqKey = process.env.GROQ_API_KEY;
